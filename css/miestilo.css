@@ -1,0 +1,70 @@
+body {
+    background-color: beige;
+}
+
+.gris{
+    color: gray;
+}
+
+#enjoy{
+    background-color: lightgray;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.amatic-sc-regular {
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.amatic-sc-bold {
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: rgb(65, 62, 62);
+}
+
+
+#enjoy h1{
+    font-size: 60px;
+}
+
+
+#about {
+    padding: 60px;
+}
+
+.rojo{
+    color: red;
+}
+
+#footer{
+    padding: 40px;
+}
+
+#footer p{
+    color: rgb(211, 201, 201);
+}
+
+.grisito{
+    color: rgb(129, 129, 129) !important;
+}
+
+.footer-social a {
+  display: inline-flex;           
+  align-items: center;
+  justify-content: center;
+  width: 40px;                    
+  height: 40px;
+  border: 1px solid #6c757d;      
+  border-radius: 50%;            
+  color: #fff;                   
+  font-size: 18px;                
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.large{
+    font-size: 30px !important;
+}
